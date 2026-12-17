@@ -1,0 +1,8 @@
+{
+  "name": "standardize-names",
+  "description": "Name or review Redshift tables, views, and stored procedures against the BI naming standard (dim_/fct_/bridge_/stg_ prefixes, grain suffix, _vw on views).",
+  "author": {
+    "name": "Cars BI"
+  },
+  "keywords": ["redshift", "naming", "convention", "bi_vw", "dimensional", "views"]
+}
